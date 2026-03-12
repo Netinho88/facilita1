@@ -1,0 +1,33 @@
+<?php
+
+namespace App\Providers;
+
+use App\Models\User;
+use App\Policies\UserBloodVisibilityPolicy;
+use Illuminate\Foundation\Support\Providers\AuthServiceProvider as ServiceProvider;
+use Illuminate\Support\Facades\Gate;
+
+class AuthServiceProvider extends ServiceProvider
+{
+    /**
+     * The policy mappings for the application.
+     *
+     * @var array<class-string, class-string>
+     */
+    protected $policies = [
+        User::class => UserBloodVisibilityPolicy::class,
+    ];
+
+    /**
+     * Register any authentication / authorization services.
+     *
+     * @return void
+     */
+    public function boot()
+    {
+        $this->registerPolicies();
+
+        Gate::define('view-user-blood', [UserBloodVisibilityPolicy::class, 'view']);
+        Gate::define('manage-facilita-admin', fn (User $user) => (bool) $user->is_admin);
+    }
+}

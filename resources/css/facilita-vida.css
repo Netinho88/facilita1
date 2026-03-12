@@ -1,0 +1,181 @@
+.fv-health-scope {
+    --fv-blue: #0a4d8c;
+    --fv-blue-soft: #edf4fb;
+    --fv-green: #0f9d58;
+    --fv-surface: #ffffff;
+    --fv-border: #dce8f5;
+    --fv-text: #17324d;
+    --fv-muted: #5c748d;
+}
+
+.fv-health-scope .fv-hero,
+.fv-health-scope .fv-panel,
+.fv-health-scope .fv-card,
+.fv-health-scope .fv-card-link {
+    background: var(--fv-surface);
+    border: 1px solid var(--fv-border);
+    border-radius: 20px;
+    box-shadow: 0 8px 26px rgba(10, 77, 140, 0.08);
+}
+
+.fv-health-scope .fv-hero {
+    padding: 2rem;
+    background: linear-gradient(135deg, #0a4d8c, #0f6db0);
+    color: #f3fbff;
+}
+
+.fv-health-scope .fv-panel {
+    padding: 1.25rem;
+}
+
+.fv-health-scope .fv-title {
+    font-size: 1.95rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.fv-health-scope .fv-title-sm {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--fv-text);
+}
+
+.fv-health-scope .fv-kicker {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    opacity: 0.9;
+    font-weight: 700;
+}
+
+.fv-health-scope .fv-subtitle {
+    color: var(--fv-muted);
+    font-size: 0.95rem;
+}
+
+.fv-health-scope .fv-hero .fv-subtitle {
+    color: #d5eaff;
+}
+
+.fv-health-scope .fv-filter-grid {
+    display: grid;
+    gap: 0.55rem;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.fv-health-scope .fv-input {
+    border: 1px solid var(--fv-border);
+    border-radius: 12px;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.92rem;
+    color: var(--fv-text);
+    background: #fff;
+}
+
+.fv-health-scope .fv-input:focus {
+    outline: none;
+    border-color: #74a7d6;
+    box-shadow: 0 0 0 3px rgba(10, 77, 140, 0.12);
+}
+
+.fv-health-scope .fv-check {
+    border: 1px solid var(--fv-border);
+    border-radius: 12px;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.86rem;
+    color: var(--fv-muted);
+    display: inline-flex;
+    gap: 0.45rem;
+    align-items: center;
+}
+
+.fv-health-scope .fv-btn-primary,
+.fv-health-scope .fv-btn-secondary {
+    border-radius: 12px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    padding: 0.6rem 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fv-health-scope .fv-btn-primary {
+    background: var(--fv-blue);
+    color: #fff;
+    border: none;
+}
+
+.fv-health-scope .fv-btn-secondary {
+    background: #fff;
+    color: var(--fv-blue);
+    border: 1px solid #9ec3e5;
+}
+
+.fv-health-scope .fv-card-link {
+    padding: 1rem;
+    text-decoration: none;
+}
+
+.fv-health-scope .fv-card {
+    padding: 1rem;
+}
+
+.fv-health-scope .fv-card-title {
+    color: var(--fv-text);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.fv-health-scope .fv-card-meta {
+    color: var(--fv-muted);
+    font-size: 0.82rem;
+}
+
+.fv-health-scope .fv-card-section {
+    color: var(--fv-muted);
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+.fv-health-scope .fv-badge {
+    display: inline-block;
+    margin-top: 0.55rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.26rem 0.64rem;
+}
+
+.fv-health-scope .fv-badge.is-normal {
+    background: #dff5e8;
+    color: #177b48;
+}
+
+.fv-health-scope .fv-badge.is-low {
+    background: #fff3d8;
+    color: #b47b00;
+}
+
+.fv-health-scope .fv-badge.is-critical {
+    background: #ffe3e3;
+    color: #bc3131;
+}
+
+.fv-health-scope .fv-badge.is-neutral {
+    background: #edf2f7;
+    color: #4a5d72;
+}
+
+.fv-health-scope .fv-icon-wrap {
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 0.85rem;
+    border: 1px solid #c7ddf2;
+    background: var(--fv-blue-soft);
+    color: var(--fv-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+

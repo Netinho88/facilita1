@@ -1,0 +1,1 @@
+(self.webpackChunk=self.webpackChunk||[]).push([[928],{928(){window.dispatchEvent(new CustomEvent("facilita:charts:ready"))}}]);

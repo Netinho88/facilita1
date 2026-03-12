@@ -1,0 +1,39 @@
+.dark .fv-health-scope {
+    --fv-blue: #4ba2e7;
+    --fv-blue-soft: #1f3550;
+    --fv-green: #37b66e;
+    --fv-surface: #1c2a3a;
+    --fv-border: #284158;
+    --fv-text: #e5f1ff;
+    --fv-muted: #a5c0d8;
+}
+
+.dark .fv-health-scope .fv-hero {
+    background: linear-gradient(135deg, #17324d, #1f4d75);
+    color: #e5f1ff;
+}
+
+.dark .fv-health-scope .fv-input,
+.dark .fv-health-scope .fv-check {
+    background: #132536;
+    border-color: #2f4c66;
+    color: #d9ebfb;
+}
+
+.dark .fv-health-scope .fv-btn-primary {
+    background: #1ea464;
+    color: #effff7;
+}
+
+.dark .fv-health-scope .fv-btn-secondary {
+    background: #17293b;
+    border-color: #3e678c;
+    color: #c9e3fb;
+}
+
+.dark .fv-health-scope .fv-icon-wrap {
+    background: #1a3046;
+    border-color: #315172;
+    color: #82c2f4;
+}
+

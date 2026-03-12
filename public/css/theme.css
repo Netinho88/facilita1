@@ -1,0 +1,161 @@
+:root {
+  --primary: #ff6b00;
+  --primary-light: #ff8c33;
+  --primary-dark: #e65c00;
+
+  --bg-main: #ffffff;
+  --bg-card: #f9f9f9;
+  --text-main: #222222;
+  --text-muted: #6b6b6b;
+  --border-color: #e5e5e5;
+  --shadow-color: rgba(16, 24, 40, 0.08);
+}
+
+[data-theme="dark"] {
+  --primary: #ff7a1a;
+  --primary-light: #ff9a4d;
+  --primary-dark: #cc5200;
+
+  --bg-main: #121212;
+  --bg-card: #1e1e1e;
+  --text-main: #f1f1f1;
+  --text-muted: #aaaaaa;
+  --border-color: #2c2c2c;
+  --shadow-color: rgba(0, 0, 0, 0.18);
+}
+
+html,
+body {
+  background: var(--bg-main) !important;
+  color: var(--text-main) !important;
+}
+
+body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.btn-primary {
+  background: var(--primary);
+  border: none;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+input,
+select,
+textarea {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* Tailwind utility harmonization for theme consistency */
+.bg-white,
+.dark .bg-white {
+  background-color: var(--bg-card) !important;
+}
+
+.bg-gray-50,
+.dark .bg-gray-50,
+.bg-slate-50,
+.dark .bg-slate-50 {
+  background-color: var(--bg-main) !important;
+}
+
+.bg-gray-100,
+.dark .bg-gray-100,
+.bg-slate-100,
+.dark .bg-slate-100 {
+  background-color: var(--bg-card) !important;
+}
+
+.text-gray-900,
+.dark .text-gray-900,
+.text-slate-900,
+.dark .text-slate-900 {
+  color: var(--text-main) !important;
+}
+
+.text-gray-800,
+.dark .text-gray-800,
+.text-slate-800,
+.dark .text-slate-800 {
+  color: var(--text-main) !important;
+}
+
+.text-gray-700,
+.dark .text-gray-700,
+.text-slate-700,
+.dark .text-slate-700 {
+  color: var(--text-main) !important;
+}
+
+.text-gray-600,
+.dark .text-gray-600,
+.text-slate-600,
+.dark .text-slate-600,
+.text-gray-500,
+.dark .text-gray-500,
+.text-slate-500,
+.dark .text-slate-500,
+.text-gray-400,
+.dark .text-gray-400,
+.text-slate-400,
+.dark .text-slate-400 {
+  color: var(--text-muted) !important;
+}
+
+.border-gray-100,
+.dark .border-gray-100,
+.border-gray-200,
+.dark .border-gray-200,
+.border-gray-300,
+.dark .border-gray-300,
+.border-slate-200,
+.dark .border-slate-200,
+.border-slate-700,
+.dark .border-slate-700,
+.border-slate-800,
+.dark .border-slate-800 {
+  border-color: var(--border-color) !important;
+}
+
+.text-brand {
+  color: var(--primary) !important;
+}
+
+.bg-brand {
+  background-color: var(--primary) !important;
+}
+
+.hover\:bg-orange-600:hover {
+  background-color: var(--primary-dark) !important;
+}
+
+.hover\:text-brand:hover {
+  color: var(--primary) !important;
+}
+
+[data-theme="dark"] .shadow-sm,
+[data-theme="dark"] .shadow,
+[data-theme="dark"] .shadow-md,
+[data-theme="dark"] .shadow-lg,
+[data-theme="dark"] .shadow-xl,
+[data-theme="dark"] .shadow-2xl {
+  box-shadow: 0 2px 8px var(--shadow-color) !important;
+}
